@@ -1,34 +1,71 @@
 {
   "entries": {
-    "actions/checkout@v7.0.0": {
+    "actions/checkout@v7.0.1": {
       "repo": "actions/checkout",
-      "version": "v7.0.0",
-      "sha": "9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0"
+      "version": "v7.0.1",
+      "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1"
     },
-    "actions/download-artifact@v8.0.1": {
+    "actions/download-artifact@v8.0.2": {
       "repo": "actions/download-artifact",
-      "version": "v8.0.1",
-      "sha": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c"
+      "version": "v8.0.2",
+      "sha": "9000827ccba6bdab643e8b6fd33ac0654aef8333"
     },
     "actions/github-script@v9.0.0": {
       "repo": "actions/github-script",
       "version": "v9.0.0",
       "sha": "3a2844b7e9c422d3c10d287c895573f7108da1b3"
     },
-    "actions/upload-artifact@v7.0.1": {
+    "actions/upload-artifact@v7.0.2": {
       "repo": "actions/upload-artifact",
-      "version": "v7.0.1",
-      "sha": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a"
+      "version": "v7.0.2",
+      "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
     },
-    "github/gh-aw-actions/setup-cli@v0.81.6": {
+    "github/gh-aw-actions/setup-cli@v1.4.8": {
       "repo": "github/gh-aw-actions/setup-cli",
-      "version": "v0.81.6",
-      "sha": "ba6380cc6e5be5d21677bebe04d52fb48e3abec7"
+      "version": "v1.4.8",
+      "sha": "77d9990c6365a3aec005be071518ac236abafce5"
     },
-    "github/gh-aw-actions/setup@v0.81.6": {
+    "github/gh-aw-actions/setup@v1.4.8": {
       "repo": "github/gh-aw-actions/setup",
-      "version": "v0.81.6",
-      "sha": "ba6380cc6e5be5d21677bebe04d52fb48e3abec7"
+      "version": "v1.4.8",
+      "sha": "77d9990c6365a3aec005be071518ac236abafce5"
+    }
+  },
+  "containers": {
+    "ghcr.io/github/gh-aw-firewall/agent:0.29.23": {
+      "image": "ghcr.io/github/gh-aw-firewall/agent:0.29.23",
+      "digest": "sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709",
+      "pinned_image": "ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709"
+    },
+    "ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23": {
+      "image": "ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23",
+      "digest": "sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347",
+      "pinned_image": "ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347"
+    },
+    "ghcr.io/github/gh-aw-firewall/router:0.29.23": {
+      "image": "ghcr.io/github/gh-aw-firewall/router:0.29.23",
+      "digest": "sha256:a606beb60fca03f05594911f3ada916f7ca4fd0342707c192b94710383dd5b66",
+      "pinned_image": "ghcr.io/github/gh-aw-firewall/router:0.29.23@sha256:a606beb60fca03f05594911f3ada916f7ca4fd0342707c192b94710383dd5b66"
+    },
+    "ghcr.io/github/gh-aw-firewall/squid:0.29.23": {
+      "image": "ghcr.io/github/gh-aw-firewall/squid:0.29.23",
+      "digest": "sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2",
+      "pinned_image": "ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2"
+    },
+    "ghcr.io/github/gh-aw-mcpg:v0.5.17": {
+      "image": "ghcr.io/github/gh-aw-mcpg:v0.5.17",
+      "digest": "sha256:729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343",
+      "pinned_image": "ghcr.io/github/gh-aw-mcpg:v0.5.17@sha256:729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+    },
+    "ghcr.io/github/gh-aw-node": {
+      "image": "ghcr.io/github/gh-aw-node",
+      "digest": "sha256:1ee08ba84b321ff231ca905b73e6e7da8f5fd177bcc6433a56631fce2b5a0f2f",
+      "pinned_image": "ghcr.io/github/gh-aw-node@sha256:1ee08ba84b321ff231ca905b73e6e7da8f5fd177bcc6433a56631fce2b5a0f2f"
+    },
+    "ghcr.io/github/github-mcp-server:v2.3.0": {
+      "image": "ghcr.io/github/github-mcp-server:v2.3.0",
+      "digest": "sha256:f8ee4dedc7d5c8cb32854ab91cc92a31c55a8a5510708cf8742e9f9427588ca6",
+      "pinned_image": "ghcr.io/github/github-mcp-server:v2.3.0@sha256:f8ee4dedc7d5c8cb32854ab91cc92a31c55a8a5510708cf8742e9f9427588ca6"
     }
   }
 }
